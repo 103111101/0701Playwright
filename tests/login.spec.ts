@@ -8,8 +8,8 @@ test('has title', async ({ page }) => {
   await expect.soft(page).toHaveTitle(/Demo/);
   
   
-  //await page.locator('input[name="username"]').fill('one');
-  // 1. 如果知道它是用來輸入帳號的，可以直接透過 name 屬性精準定位
+  //await page.locator('input[name="username"]').fill('one');hello
+  // 1. 如果知道它是用來輸入帳號的，可以直接透過 name 屬性精準定位0701edit
   await page.getByRole('textbox', { name: 'username' });
   await page.locator('input[name="password"]').fill('one');
   await page.getByRole('button', { name: 'Login' }).click();
