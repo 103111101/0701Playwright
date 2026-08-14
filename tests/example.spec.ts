@@ -23,7 +23,7 @@ test('get started link', async ({ page }) => {
 
 test('has record', async ({ page }) => {
   await page.goto('https://playwright.dev/');
-
+  console.log("分支測試0426");
 
 
 });
